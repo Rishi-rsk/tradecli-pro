@@ -1,0 +1,5 @@
+2026-05-01 22:13:45,522 - ERROR - {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-01 22:13:52,473 - ERROR - {'code': -2015, 'msg': 'Invalid API-key, IP, or permissions for action'}
+2026-05-01 22:16:54,364 - INFO - Order success: {'orderId': 13097057731, 'status': 'NEW', 'executedQty': '0.0000', 'avgPrice': '0.00'}
+2026-05-01 22:18:45,268 - ERROR - {'code': -1021, 'msg': 'Timestamp for this request is outside of the recvWindow.'}
+2026-05-01 22:19:00,238 - INFO - Order success: {'orderId': 13097062828, 'status': 'NEW', 'executedQty': '0.0000', 'avgPrice': '0.00'}
